@@ -4,7 +4,7 @@ A service connected to OpenConext as a Service Provider (SP) can actively retrie
 
 A complete specification of the OpenConext API can be found in the [SURFconext API pages](https://wiki.surfnet.nl/display/surfconextdev/SURFconext+API). Although in principle both APIs are the same and use the same code base, there are some minor implementation differences. Here, we will look at the specific differences between the SURFconext API and the OpenConext API.
 
-Using the OpenConext API from a service means you must implement an OpenConext API client. Documentation is available on how this can be done using [Java](use-api-java) or [PHP](use-api-php). 
+Using the OpenConext API from a service means you must implement an OpenConext API client. Documentation is available on how this can be done using [Java](Use-API-with-Java) or [PHP](Use-API-with-php). 
 
 >  Note that the URLs used in the examples are for demonstration purposes only.  To view in your own environment, modify the URL to match your installation.
  
